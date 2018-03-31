@@ -34,7 +34,7 @@ A few sections offer additional functionality or depart from this model in other
 
 ### Passwords
 
-The three password properties in `Passwords` will always be blank after you read from the web interface, because of course the web pages don't display the current passwords. 
+The three password properties in `Passwords` will always be blank after you read from the web interface, because of course the web pages don't display the current passwords. For this reason, the JSON configuration for a list also will not include passwords.
 
 ### Membership
 
@@ -55,6 +55,9 @@ UnsubscribeAsync();
 
 // Takes a regex and returns an IEnumerable<Member>
 SearchMembersAsync();
+
+// Saves properties on an IEnumerable<Member>
+SaveMembersAsync();
 
 ChangeMemberAddressAsync(string oldAddress, string newAddress);
 ```
